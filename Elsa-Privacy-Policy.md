@@ -32,10 +32,10 @@
 
 ## KULLANICI HAKKLARI:
 ・♪ Elsa Ekonomi ve Farm Botu kullanıcılarımızın kişisel bilgilerine dair şu hakları vardır:
-**1. Erişim Hakkı:** Hata olduğunu düşünme anında kişisel bilgilerinize erişme ve kontrol etme hakkı. 
-**2. Düzeltme Hakkı**: Yanlış veya eksik bilgileri düzeltme, hata sonucu oluşan durumlarda düzeltme talebinde bulunma hakkı. 
-**3. Silme Hakkı**: kişisel bilgilerinizi, oyun istatistiklerinizi oyundan sildirme hakkı.
-**4. İtiraz Hakkı:** Belirli veri işleme faaliyetlerinde aksaklık, hata için itiraz hakkı. 
+1. **Erişim Hakkı:** Hata olduğunu düşünme anında kişisel bilgilerinize erişme ve kontrol etme hakkı. 
+2. **Düzeltme Hakkı**: Yanlış veya eksik bilgileri düzeltme, hata sonucu oluşan durumlarda düzeltme talebinde bulunma hakkı. 
+3. **Silme Hakkı**: kişisel bilgilerinizi, oyun istatistiklerinizi oyundan sildirme hakkı.
+4. **İtiraz Hakkı:** Belirli veri işleme faaliyetlerinde aksaklık, hata için itiraz hakkı. 
 
 ## DEĞİŞİKLİKLER:
 ・Gelişen sistem ve oyun sistemimiz sonucunda "Gizlilik Politikamızı zaman zaman güncelleyebiliriz". Değişikliklerden haberdar olmak için politikamızı düzenli olarak gözden geçiriniz. Aksi takdirde yapılan güncellemelerden sonra sorumluluk size aittir.
