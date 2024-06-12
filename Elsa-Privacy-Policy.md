@@ -1,6 +1,6 @@
 # ♪ Elsa Ekonomi ve Farm Botu'nun Gizlilik Politikası
 
-・**♪ Elsa Ekibi** olarak kullanıcılarımızın gizliliğini ciddiye alıyor, önemsiyor ve gizliliğinizi korumayı taahhüt ediyoruz. Bu Gizlilik Politikası;** ♪ Elsa Ekonomi ve Farm Botu'nu** kullanırken kişisel verilerinizin toplanması, kullanılması, işlenmesi ve saklanması konusunda sizi bilgilendirmektedir.
+・**♪ Elsa Ekibi** olarak kullanıcılarımızın gizliliğini ciddiye alıyor, önemsiyor ve gizliliğinizi korumayı taahhüt ediyoruz. Bu Gizlilik Politikası; **♪ Elsa Ekonomi ve Farm Botu'nu** kullanırken kişisel verilerinizin toplanması, kullanılması, işlenmesi ve saklanması konusunda sizi bilgilendirmektedir.
 
 ## TOPLANAN BİLGİLER:
 ・**♪ Elsa Ekonomi ve Farm Botu'nu** kullanmanız sırasında aşağıdaki türde bilgiler toplanabilir:
