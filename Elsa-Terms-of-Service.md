@@ -4,7 +4,7 @@
 Bu Hizmet Şartları, Elsa Ekibi tarafından sunulan ve işletilen ♪ Elsa Ekonomi ve Farm Botu'nun  kullanımını düzenler. **Botumuza erişerek ve kullanarak, bu Şartları kabul etmiş olursunuz. Eğer bu Şartları kabul etmiyorsanız, Botu kullanmamalısınız.**
 
 ## HİZMET AÇIKLAMASI:
-* Bot, kullanıcıların çiftlik, balık tutma, ekonomi oyunları, şans oyunları ve çiftçilik oyunlarındaki etkinlik, seviye ve görevleri oyunu oynayarak yerine getirmelerine yardımcı olan bir hizmettir. Bu hizmet, kullanıcıların izni ve talimatları doğrultusunda otomatik eylemler gerçekleştirir.
+* Elsa Bot, kullanıcıların çiftlik, balık tutma, ekonomi oyunları, şans oyunları ve çiftçilik oyunlarındaki etkinlik, seviye ve görevleri oyunu oynayarak yerine getirmelerine yardımcı olan bir hizmettir. Bu hizmet, kullanıcıların izni ve talimatları doğrultusunda otomatik eylemler gerçekleştirir.
 
 ## KULLANICI SORUMLULUKLARI:
 - Botu yasal amaçlar doğrultusunda kullanmalısınız.
